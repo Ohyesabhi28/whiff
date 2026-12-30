@@ -87,3 +87,10 @@ Its scene is `scripts/intro_blender.py`, which renders PNG frames for ffmpeg to 
 Data: A. Vergara (2012), Gas Sensor Array Drift Dataset at Different
 Concentrations, UCI Machine Learning Repository, doi:10.24432/C5MK6M. Research
 use only, no commercial use.
+
+## Licence
+
+The code is under the MIT licence (see `LICENSE`). It does not cover the photos
+in `static/photos`, which keep their own Wikimedia Commons licences (credited in
+the app), or the downloaded sensor data and model weights, which have their own
+terms.
