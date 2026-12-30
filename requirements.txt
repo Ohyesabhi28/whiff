@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.2.1
+dgl==2.2.1
+dgllife==0.3.2
+deepchem==2.8.0
+numpy<2
+torchdata==0.7.1
+pyyaml
+pydantic
+pandas
+scikit-learn
+scikit-multilearn
+pyrfume
+rdkit
+streamlit
+pytest

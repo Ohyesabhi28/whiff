@@ -1,0 +1,39 @@
+{
+ "version": "0.0.1",
+ "configurations": [
+  {
+   "name": "fake-nose",
+   "runtimeExecutable": "C:/Desktop/ML/.venv/Scripts/python.exe",
+   "runtimeArgs": [
+    "-m",
+    "streamlit",
+    "run",
+    "app.py",
+    "--server.headless",
+    "true",
+    "--server.port",
+    "8501",
+    "--browser.gatherUsageStats",
+    "false"
+   ],
+   "port": 8501
+  },
+  {
+   "name": "leak-monitor",
+   "runtimeExecutable": "C:/Desktop/ML/.venv/Scripts/python.exe",
+   "runtimeArgs": [
+    "-m",
+    "streamlit",
+    "run",
+    "leak_app.py",
+    "--server.headless",
+    "true",
+    "--server.port",
+    "8502",
+    "--browser.gatherUsageStats",
+    "false"
+   ],
+   "port": 8502
+  }
+ ]
+}
